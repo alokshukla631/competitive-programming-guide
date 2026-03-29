@@ -12,7 +12,7 @@
 - **UVA Online Judge** (https://onlinejudge.org/) - classic problems, huge archive
 
 ## Structured Problem Sheets
-- **Mostafa Saad's Junior Training Sheet** (link to Google Sheet) - ~950 problems, blind-order training
+- **Mostafa Saad's Junior Training Sheet** (https://bit.ly/48hsNcf) - ~950 problems, blind-order training
 - **TLE Eliminators CP-31 Sheet** (https://github.com/Devansh-Sabharwal/Codeforces-TLEs-CP-31) - 31 problems per rating level
 - **Striver's CP Sheet** (https://takeuforward.org/competitive-programming/strivers-cp-sheet) - 297 problems by topic
 - **A2OJ Ladders Mirror** (https://a2oj.netlify.app/) - rating-based problem ladders
@@ -21,7 +21,7 @@
 ## Learning Platforms & Guides
 - **USACO Guide** (https://usaco.guide/) - comprehensive free guide from Bronze to Platinum
 - **CP-Algorithms** (https://cp-algorithms.com/) - algorithm encyclopedia with implementations
-- **GeeksforGeeks CP Handbook** (https://www.geeksforgeeks.org/competitive-programming/) - good reference
+
 
 ## YouTube Channels
 - **Errichto** - excellent CP tutorials and contest solutions
