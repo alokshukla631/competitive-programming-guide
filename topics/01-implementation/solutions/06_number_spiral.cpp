@@ -17,23 +17,19 @@ int main() {
         long long rowNum, colNum;
         cin >> rowNum >> colNum;
 
-        // the cell sits on layer k = max(row, col)
-        long long layerNum = max(rowNum, colNum);
         long long cellValue;
 
-        if (layerNum % 2 == 1) {
-            // odd layer: values go down column k, then left along row k
-            if (rowNum < colNum) {
-                cellValue = (layerNum - 1) * (layerNum - 1) + rowNum;
+        if (colNum > rowNum) {
+            if (colNum % 2 == 0) {
+                cellValue  = (colNum - 1) * (colNum - 1) + rowNum;
             } else {
-                cellValue = layerNum * layerNum - colNum + 1;
+                cellValue = colNum * colNum - rowNum + 1;
             }
         } else {
-            // even layer: values go right along row k, then up column k
-            if (rowNum > colNum) {
-                cellValue = (layerNum - 1) * (layerNum - 1) + colNum;
+            if (rowNum % 2 == 0) {
+                cellValue = rowNum * rowNum - colNum + 1;
             } else {
-                cellValue = layerNum * layerNum - rowNum + 1;
+                cellValue = (rowNum - 1) * (rowNum - 1) + colNum;
             }
         }
 
